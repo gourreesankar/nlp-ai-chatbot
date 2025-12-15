@@ -1,0 +1,2336 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello, are you available to chat right now?",
+        "Hi there, could you assist me with some information?",
+        "Good morning, I would like to ask a few questions.",
+        "Greetings, are you the university virtual assistant?",
+        "Hey, is there anyone online who can help me?"
+      ],
+      "responses": [
+        "Hello! I am the University Virtual Assistant. How can I assist you today?",
+        "Greetings! I am here to answer all your queries regarding admissions, academics, and campus life."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Thank you, I will talk to you later.",
+        "Goodbye, have a wonderful day ahead.",
+        "I am done with my questions, see you later.",
+        "I need to leave now, goodbye.",
+        "That is all the help I needed, thank you."
+      ],
+      "responses": [
+        "Goodbye! Have a productive day ahead.",
+        "See you later! Don't forget to check the student portal for updates."
+      ]
+    },
+    {
+      "tag": "university_info",
+      "patterns": [
+        "Can you tell me some details about the university's history?",
+        "Is this university accredited by the government authorities?",
+        "What is the current national ranking of this college?",
+        "When was this university originally established?"
+      ],
+      "responses": [
+        "Established in 1998, we are a NAAC 'A+' accredited institution ranked among the top 50 universities nationwide."
+      ]
+    },
+    {
+      "tag": "location_address",
+      "patterns": [
+        "Could you please provide the full address of the campus?",
+        "Where exactly is the college located in the city?",
+        "How can I reach the campus from the nearest railway station?",
+        "What is the nearest landmark to identify the college?"
+      ],
+      "responses": [
+        "We are located at 123 Knowledge Park, Tech City. The nearest landmark is the Central Metro Station (2km away)."
+      ]
+    },
+    {
+      "tag": "contact_reception",
+      "patterns": [
+        "What is the phone number for the main reception desk?",
+        "How do I contact the college administration office?",
+        "Is there a general enquiry number I can call?",
+        "Can you give me the contact details for the front desk?"
+      ],
+      "responses": [
+        "You can reach the General Enquiry desk at +91-12345-67890 between 9 AM and 5 PM."
+      ]
+    },
+    {
+      "tag": "contact_email",
+      "patterns": [
+        "What is the official email address for correspondence?",
+        "Where can I send an email regarding my query?",
+        "Do you have a specific email ID for admissions?",
+        "How do I contact the support team via email?"
+      ],
+      "responses": [
+        "For general queries, email info@university.edu. For admissions, use admissions@university.edu."
+      ]
+    },
+    {
+      "tag": "website_url",
+      "patterns": [
+        "Can you share the link to the official website?",
+        "What is the URL for the university student portal?",
+        "Where can I find the college's main webpage?",
+        "How do I access the university website online?"
+      ],
+      "responses": [
+        "Our official website is www.university.edu. The student portal can be accessed at portal.university.edu."
+      ]
+    },
+    {
+      "tag": "admission_ug_eligibility",
+      "patterns": [
+        "What are the eligibility criteria for the B.Tech program?",
+        "Is it possible to join the engineering course after 12th grade?",
+        "How many marks are required in 12th grade for admission?",
+        "What are the prerequisites for undergraduate admission?"
+      ],
+      "responses": [
+        "For B.Tech, you need a minimum of 60% in Physics, Chemistry, and Maths in your 12th-grade board exams."
+      ]
+    },
+    {
+      "tag": "admission_pg_eligibility",
+      "patterns": [
+        "What are the requirements for the M.Tech program?",
+        "Am I eligible to do an MBA at this university?",
+        "What are the admission criteria for postgraduate courses?",
+        "Do I need a specific score for the Master's program?"
+      ],
+      "responses": [
+        "For PG courses, you need a relevant Bachelor's degree with at least 55% marks. A valid GATE or CAT score is preferred."
+      ]
+    },
+    {
+      "tag": "admission_phd",
+      "patterns": [
+        "How can I apply for a Ph.D. position here?",
+        "What is the procedure for doctoral program admission?",
+        "Are there any entrance tests for research scholars?",
+        "What is the eligibility for the Ph.D. program?"
+      ],
+      "responses": [
+        "Ph.D. admissions are conducted twice a year (June and December) based on an entrance test and interview."
+      ]
+    },
+    {
+      "tag": "admission_process",
+      "patterns": [
+        "How do I submit my application form online?",
+        "Can you explain the step-by-step admission process?",
+        "Where can I find the online admission form?",
+        "What is the procedure to apply for a seat?"
+      ],
+      "responses": [
+        "1. Register on our website. 2. Fill the application form. 3. Upload documents. 4. Pay the application fee. 5. Submit."
+      ]
+    },
+    {
+      "tag": "admission_documents",
+      "patterns": [
+        "What specific documents do I need to carry for admission?",
+        "Is there a checklist of certificates required for counseling?",
+        "Do I need to submit my original documents or copies?",
+        "What paperwork is necessary for the verification process?"
+      ],
+      "responses": [
+        "You need 10th/12th Marksheets, Transfer Certificate, Migration Certificate, Aadhar Card, and 5 Passport photos."
+      ]
+    },
+    {
+      "tag": "admission_deadline",
+      "patterns": [
+        "When is the last date to submit the application form?",
+        "Has the application deadline passed for this year?",
+        "When does the admission portal close for new applicants?",
+        "Is there a late date for submitting applications?"
+      ],
+      "responses": [
+        "The application deadline for the current session is August 31st. Late applications are accepted until September 10th with a fine."
+      ]
+    },
+    {
+      "tag": "admission_international",
+      "patterns": [
+        "Does the university accept applications from international students?",
+        "Is there a specific quota for foreign nationals?",
+        "How can an NRI student apply for admission?",
+        "Do you have a 'Study in India' program?"
+      ],
+      "responses": [
+        "Yes, we have an International Affairs office. Foreign students can apply via the 'Study in India' portal or direct NRI quota."
+      ]
+    },
+    {
+      "tag": "fee_btech",
+      "patterns": [
+        "What is the tuition fee structure for the B.Tech course?",
+        "How much does the Computer Science engineering program cost?",
+        "Can you tell me the semester fee for B.Tech?",
+        "Are there any development fees included in the engineering fee?"
+      ],
+      "responses": [
+        "The tuition fee for B.Tech is $2,500 per semester. An additional annual development fee of $200 applies."
+      ]
+    },
+    {
+      "tag": "fee_mba",
+      "patterns": [
+        "How much is the fee for the MBA program?",
+        "What is the total cost of the management course?",
+        "Can you detail the fee structure for the MBA degree?",
+        "Does the MBA fee include study materials?"
+      ],
+      "responses": [
+        "The MBA fee is $4,000 per semester, which includes study materials and industrial tour charges."
+      ]
+    },
+    {
+      "tag": "fee_payment_mode",
+      "patterns": [
+        "What are the different ways I can pay my fees?",
+        "Do you accept fee payments via credit card?",
+        "Is online fee payment available through the portal?",
+        "Can I transfer the fees directly to the bank account?"
+      ],
+      "responses": [
+        "You can pay fees via Net Banking, Credit/Debit Card, or UPI through the student portal. Cash is accepted only at the campus bank."
+      ]
+    },
+    {
+      "tag": "fee_refund",
+      "patterns": [
+        "What is the policy for fee refunds if I cancel admission?",
+        "Will I get a full refund if I withdraw before classes start?",
+        "Is the admission fee refundable if I leave?",
+        "How much money will be deducted upon withdrawal?"
+      ],
+      "responses": [
+        "100% refund if withdrawn before the session starts. 50% refund within 15 days. No refund after 30 days."
+      ]
+    },
+    {
+      "tag": "scholarship_merit",
+      "patterns": [
+        "Does the university offer any merit-based scholarships?",
+        "Are there fee waivers for students who are toppers?",
+        "What scholarship can I get if I have high marks?",
+        "What are the criteria for the merit scholarship?"
+      ],
+      "responses": [
+        "Students with >95% in 12th grade get a 100% tuition waiver. Students with >90% get a 50% waiver."
+      ]
+    },
+    {
+      "tag": "scholarship_sports",
+      "patterns": [
+        "Is there a specific scholarship for sports players?",
+        "Do national level athletes get a fee discount?",
+        "What is the sports quota scholarship policy?",
+        "Are tuition waivers available for sports achievers?"
+      ],
+      "responses": [
+        "Yes, national and state-level players are eligible for a 25% to 100% tuition waiver depending on their achievement level."
+      ]
+    },
+    {
+      "tag": "loans_education",
+      "patterns": [
+        "Does the university assist with education loans?",
+        "Can I get a bank loan for my studies here?",
+        "How do I get a bonafide certificate for a bank loan?",
+        "Which banks have tie-ups for student loans?"
+      ],
+      "responses": [
+        "We have tie-ups with SBI and HDFC bank. You can download the 'Fee Estimation Letter' from the portal to apply for a loan."
+      ]
+    },
+    {
+      "tag": "course_cse",
+      "patterns": [
+        "Can you tell me more about the Computer Science syllabus?",
+        "What subjects will we learn in the CSE program?",
+        "Does the CSE curriculum include Artificial Intelligence?",
+        "What is the scope of Computer Science here?"
+      ],
+      "responses": [
+        "CSE covers Data Structures, Algorithms, AI, Web Development, Cloud Computing, and Operating Systems."
+      ]
+    },
+    {
+      "tag": "academic_calendar",
+      "patterns": [
+        "When does the academic semester officially begin?",
+        "Where can I find the academic calendar for this year?",
+        "What are the dates for the current academic session?",
+        "When does the summer break usually start?"
+      ],
+      "responses": [
+        "The Odd Semester runs from August to December. The Even Semester runs from January to May. Summer break is June-July."
+      ]
+    },
+    {
+      "tag": "attendance_policy",
+      "patterns": [
+        "What is the minimum attendance required to write exams?",
+        "Is it mandatory to have 75% attendance?",
+        "What happens if my attendance falls below the limit?",
+        "Can I skip classes if I have a valid reason?"
+      ],
+      "responses": [
+        "75% attendance is mandatory to appear for final exams. Between 65-75% is allowed only with a medical certificate."
+      ]
+    },
+    {
+      "tag": "exam_midterm",
+      "patterns": [
+        "When are the mid-term examinations scheduled?",
+        "Do we have internal exams during the semester?",
+        "When will the sessional exam dates be announced?",
+        "Is the mid-semester schedule released?"
+      ],
+      "responses": [
+        "Mid-term exams are typically conducted in October (Odd Sem) and March (Even Sem). Dates are announced 2 weeks prior."
+      ]
+    },
+    {
+      "tag": "exam_final",
+      "patterns": [
+        "When do the final semester exams take place?",
+        "Can you tell me the date for the end-semester exams?",
+        "Has the final exam schedule been published?",
+        "What is the timeline for the semester exams?"
+      ],
+      "responses": [
+        "End-semester exams are held in December and May. The detailed date sheet is released on the student portal."
+      ]
+    },
+    {
+      "tag": "grading_system",
+      "patterns": [
+        "Can you explain the grading system used by the university?",
+        "How is the CGPA calculated from the grades?",
+        "What is the minimum passing mark for a subject?",
+        "What grade points correspond to each letter grade?"
+      ],
+      "responses": [
+        "We follow a 10-point CGPA scale. O (10), A+ (9), A (8)... F (0). The passing mark is 40% (P Grade)."
+      ]
+    },
+    {
+      "tag": "results_check",
+      "patterns": [
+        "How can I check my exam results online?",
+        "Is there a direct link to view the results?",
+        "When are the exam results usually declared?",
+        "Where do I enter my roll number to see my marks?"
+      ],
+      "responses": [
+        "Results are declared 25 days after the last exam. You can check them at results.university.edu using your roll number."
+      ]
+    },
+    {
+      "tag": "revaluation",
+      "patterns": [
+        "How do I apply for revaluation of my answer script?",
+        "What is the fee for rechecking an exam paper?",
+        "I am not satisfied with my marks, what should I do?",
+        "Is there a process for scrutiny of marks?"
+      ],
+      "responses": [
+        "You can apply for revaluation within 5 days of result declaration. The fee is $15 per subject."
+      ]
+    },
+    {
+      "tag": "backlogs",
+      "patterns": [
+        "What is the procedure if I fail a subject?",
+        "When are the backlog exams conducted?",
+        "What are the rules for supplementary exams?",
+        "Is there a limit to how many backlogs I can have?"
+      ],
+      "responses": [
+        "Failed subjects can be cleared in the Supplementary Exams held in July. The fee is $20 per subject."
+      ]
+    },
+    {
+      "tag": "hostel_boys",
+      "patterns": [
+        "Is there a separate hostel facility for boys?",
+        "Where is the men's hostel located on campus?",
+        "Are there any vacancies in the boys' hostel?",
+        "What facilities are available in the boys' hostel?"
+      ],
+      "responses": [
+        "Yes, we have 3 blocks for boys located near the North Gate. Rooms are available on a twin-sharing basis."
+      ]
+    },
+    {
+      "tag": "hostel_girls",
+      "patterns": [
+        "Is there a separate hostel facility for girls?",
+        "Where is the women's hostel located?",
+        "How safe is the girls' hostel?",
+        "Does the girls' hostel have biometric security?"
+      ],
+      "responses": [
+        "The Girls' Hostel is a dedicated secure campus near the Admin Block with 24/7 security and biometric entry."
+      ]
+    },
+    {
+      "tag": "hostel_fees",
+      "patterns": [
+        "What is the fee structure for the hostel?",
+        "How much does a hostel room cost per semester?",
+        "Is the mess fee included in the hostel rent?",
+        "What is the difference in cost for AC and Non-AC rooms?"
+      ],
+      "responses": [
+        "The hostel fee is $1,200 per semester for Non-AC and $1,800 for AC rooms. This includes mess charges."
+      ]
+    },
+    {
+      "tag": "mess_food",
+      "patterns": [
+        "What kind of food is served in the mess?",
+        "Is non-vegetarian food available in the mess?",
+        "Can I see the weekly mess menu?",
+        "Is the food in the cafeteria good?"
+      ],
+      "responses": [
+        "The mess serves vegetarian food by default. Non-veg (Chicken/Egg) is served on Wednesdays and Sundays."
+      ]
+    },
+    {
+      "tag": "hostel_curfew",
+      "patterns": [
+        "What is the curfew time for the hostel students?",
+        "Are students allowed to stay out late at night?",
+        "When does the hostel gate close?",
+        "Do I need permission to enter the hostel after curfew?"
+      ],
+      "responses": [
+        "The hostel gate closes at 9:00 PM. Late entry is allowed only with prior written permission from the Warden."
+      ]
+    },
+    {
+      "tag": "laundry_service",
+      "patterns": [
+        "Is there a laundry service available in the hostel?",
+        "Are washing machines provided for students?",
+        "How much does the laundry service cost?",
+        "Where can I get my clothes ironed?"
+      ],
+      "responses": [
+        "Yes, coin-operated washing machines are available in every block. Ironing services are available at the ground floor."
+      ]
+    },
+    {
+      "tag": "library_timings",
+      "patterns": [
+        "What are the opening and closing hours of the library?",
+        "Is the library open on Sundays?",
+        "When does the reading room close?",
+        "Are library timings extended during exams?"
+      ],
+      "responses": [
+        "Mon-Sat: 8 AM - 8 PM. Sunday: 9 AM - 2 PM. The Reading Room is open 24/7 during exam weeks."
+      ]
+    },
+    {
+      "tag": "library_borrow",
+      "patterns": [
+        "How many books am I allowed to borrow at a time?",
+        "What is the library's book return policy?",
+        "How long can I keep a borrowed book?",
+        "Is there a limit on borrowing books?"
+      ],
+      "responses": [
+        "UG students can borrow 3 books for 14 days. PG students can borrow 5 books for 21 days."
+      ]
+    },
+    {
+      "tag": "digital_library",
+      "patterns": [
+        "Do students have access to e-books?",
+        "How can I access the digital library?",
+        "Can I download IEEE papers for free?",
+        "Does the library subscribe to online journals?"
+      ],
+      "responses": [
+        "Yes, students have free access to IEEE Xplore, Springer, and ScienceDirect via the campus Wi-Fi."
+      ]
+    },
+    {
+      "tag": "transport_bus",
+      "patterns": [
+        "Does the college provide bus transport?",
+        "Where can I find the bus route map?",
+        "What are the timings for the college bus?",
+        "Does the bus service cover my area?"
+      ],
+      "responses": [
+        "We have a fleet of 50 buses covering a 40km radius. Route maps are available at the Transport Office."
+      ]
+    },
+    {
+      "tag": "transport_fee",
+      "patterns": [
+        "How much is the bus fee per semester?",
+        "What is the cost of the transport pass?",
+        "Does the transport fee vary by distance?",
+        "When do I have to pay the bus fee?"
+      ],
+      "responses": [
+        "Bus fees range from $200 to $350 per semester depending on the pickup distance."
+      ]
+    },
+    {
+      "tag": "parking_rules",
+      "patterns": [
+        "Are students allowed to bring their cars?",
+        "Is there a parking space for student bikes?",
+        "What are the rules for vehicle parking?",
+        "Do I need a sticker for my vehicle?"
+      ],
+      "responses": [
+        "Students can park two-wheelers in the designated zone. Four-wheelers are not allowed for students inside the core campus."
+      ]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "How are the placements at this university?",
+        "What is the placement record for the last batch?",
+        "What was the highest package offered last year?",
+        "Which top recruiters visit the campus?"
+      ],
+      "responses": [
+        "We have a 95% placement record. Highest package: 25 LPA. Top recruiters: Google, Microsoft, TCS, Infosys."
+      ]
+    },
+    {
+      "tag": "internship",
+      "patterns": [
+        "Does the university provide internship opportunities?",
+        "Is the summer internship mandatory?",
+        "Can I do an industrial training internship?",
+        "Does the placement cell help find internships?"
+      ],
+      "responses": [
+        "A 6-week summer internship is mandatory after the 6th semester. The placement cell assists in finding opportunities."
+      ]
+    },
+    {
+      "tag": "placement_training",
+      "patterns": [
+        "Does the college offer placement training?",
+        "Are there classes for soft skills and aptitude?",
+        "When does the pre-placement training start?",
+        "Is the training integrated into the timetable?"
+      ],
+      "responses": [
+        "Yes, placement training (Aptitude, Coding, Soft Skills) starts from the 3rd year and is integrated into the timetable."
+      ]
+    },
+    {
+      "tag": "campus_wifi",
+      "patterns": [
+        "Is Wi-Fi available on the campus?",
+        "What is the password for the student Wi-Fi?",
+        "How fast is the internet connection?",
+        "How do I login to the campus network?"
+      ],
+      "responses": [
+        "Yes, free Wi-Fi is available. SSID: 'Campus_Student'. Login using your Roll Number and DOB."
+      ]
+    },
+    {
+      "tag": "labs_facilities",
+      "patterns": [
+        "Are the laboratories well-equipped?",
+        "What kind of facilities are in the computer labs?",
+        "Is there a mechanical workshop available?",
+        "Do you have advanced research labs?"
+      ],
+      "responses": [
+        "We have state-of-the-art labs including an IoT Lab, Robotics Lab, and a High-Performance Computing Center."
+      ]
+    },
+    {
+      "tag": "canteen_cafeteria",
+      "patterns": [
+        "Where is the main canteen located?",
+        "What are the timings of the cafeteria?",
+        "Is there a food court on campus?",
+        "Is the food in the canteen hygienic?"
+      ],
+      "responses": [
+        "The Main Canteen is open 8 AM - 8 PM. We also have Subway and Coffee Day outlets on campus."
+      ]
+    },
+    {
+      "tag": "medical_clinic",
+      "patterns": [
+        "Is there a doctor available on campus?",
+        "Where is the campus clinic located?",
+        "Is there a sick room for students?",
+        "What should I do in a medical emergency?"
+      ],
+      "responses": [
+        "The Health Center in Block D has a resident doctor available from 9 AM to 6 PM. A nurse is available 24/7."
+      ]
+    },
+    {
+      "tag": "ambulance",
+      "patterns": [
+        "What is the emergency ambulance number?",
+        "Is there an ambulance service available?",
+        "Who do I call for immediate medical help?",
+        "Is the ambulance service free?"
+      ],
+      "responses": [
+        "For emergencies, call the Campus Ambulance at Ext 999 or +91-99999-12345."
+      ]
+    },
+    {
+      "tag": "gym_sports",
+      "patterns": [
+        "Is there a gym available for students?",
+        "What sports facilities does the campus have?",
+        "Is there a cricket ground on campus?",
+        "Do you have a swimming pool?"
+      ],
+      "responses": [
+        "We have a central gym, cricket ground, football field, basketball courts, and an indoor swimming pool."
+      ]
+    },
+    {
+      "tag": "ragging_policy",
+      "patterns": [
+        "Is ragging allowed on campus?",
+        "How do I report a ragging incident?",
+        "Is there an anti-ragging helpline I can call?",
+        "What should I do if I am bullied?"
+      ],
+      "responses": [
+        "Ragging is strictly prohibited. Report incidents to the Anti-Ragging Committee or call the helpline 1800-123-RAG."
+      ]
+    },
+    {
+      "tag": "grievance_cell",
+      "patterns": [
+        "Where can I file a complaint?",
+        "Is there a grievance redressal mechanism?",
+        "Is there a complaint box on campus?",
+        "How do I report an issue confidentially?"
+      ],
+      "responses": [
+        "You can lodge complaints via the 'Grievance' tab on the student portal. Your identity will be kept confidential."
+      ]
+    },
+    {
+      "tag": "events_techfest",
+      "patterns": [
+        "When is the technical fest held?",
+        "Can you tell me about 'Technova'?",
+        "Are there any coding contests?",
+        "What events happen during the tech fest?"
+      ],
+      "responses": [
+        "Our annual Tech Fest 'Technova' is held in September. It features Hackathons, RoboWars, and Paper Presentations."
+      ]
+    },
+    {
+      "tag": "events_cultural",
+      "patterns": [
+        "When is the cultural fest scheduled?",
+        "What happens during the college fest?",
+        "Is there an annual day celebration?",
+        "Are there any music concerts?"
+      ],
+      "responses": [
+        "The Cultural Fest 'Sanskriti' happens in February. It includes dance, music, fashion shows, and celebrity nights."
+      ]
+    },
+    {
+      "tag": "clubs_student",
+      "patterns": [
+        "How can I join a student club?",
+        "Can you give me a list of active clubs?",
+        "Is there a coding club I can join?",
+        "When does club registration start?"
+      ],
+      "responses": [
+        "We have 20+ clubs including Coding, Robotics, Dance, Music, and Drama. Registration happens during the Club Fair in August."
+      ]
+    },
+    {
+      "tag": "ncc_nss",
+      "patterns": [
+        "Does the college have an NCC unit?",
+        "How can I join the NSS?",
+        "Are there any social service activities?",
+        "When are the NCC selection trials?"
+      ],
+      "responses": [
+        "Yes, we have active NCC (Army Wing) and NSS units. Selection trials are held in the first month of the academic year."
+      ]
+    },
+    {
+      "tag": "id_card_lost",
+      "patterns": [
+        "What should I do if I lost my ID card?",
+        "How can I get a duplicate ID card?",
+        "What is the fine for losing an ID card?",
+        "Where do I apply for a new ID card?"
+      ],
+      "responses": [
+        "Report lost ID cards to the Admin Office. A duplicate card will be issued after paying a fine of $5."
+      ]
+    },
+    {
+      "tag": "bonafide_certificate",
+      "patterns": [
+        "How can I apply for a bonafide certificate?",
+        "I need a proof of study, what should I do?",
+        "Where can I get the certificate for a bus pass?",
+        "Is the bonafide certificate available online?"
+      ],
+      "responses": [
+        "You can download the Bonafide Certificate instantly from the 'Services' section of the student portal."
+      ]
+    },
+    {
+      "tag": "transcripts",
+      "patterns": [
+        "How do I request official transcripts?",
+        "I need transcripts for US universities, what is the process?",
+        "What is the fee for getting transcripts?",
+        "How long does it take to get transcripts?"
+      ],
+      "responses": [
+        "Apply for transcripts at the Exam Cell. The fee is $5 per set. Processing time is 5-7 working days."
+      ]
+    },
+    {
+      "tag": "gate_pass",
+      "patterns": [
+        "How do I get a gate pass to leave early?",
+        "What is the procedure for a day pass?",
+        "Can I go out during class hours?",
+        "Who signs the out pass?"
+      ],
+      "responses": [
+        "Get a Gate Pass signed by your Class Advisor or HOD if you need to leave the campus during class hours."
+      ]
+    },
+    {
+      "tag": "dress_code",
+      "patterns": [
+        "Is there a specific dress code for students?",
+        "Are jeans allowed on campus?",
+        "Do we have a uniform?",
+        "What should I wear for placements?"
+      ],
+      "responses": [
+        "Smart casuals are allowed. Lab coats and shoes are mandatory for practical sessions. Formals are required for placements."
+      ]
+    },
+    {
+      "tag": "atm_bank",
+      "patterns": [
+        "Is there an ATM on campus?",
+        "Which bank has a branch here?",
+        "Where can I withdraw cash?",
+        "Is there a bank near the main gate?"
+      ],
+      "responses": [
+        "We have an SBI Branch and ATMs from SBI, HDFC, and ICICI located near the Main Gate."
+      ]
+    },
+    {
+      "tag": "post_office",
+      "patterns": [
+        "Is there a post office inside the campus?",
+        "Where can I send a courier?",
+        "Does the campus have mail service?",
+        "Where is the campus post office located?"
+      ],
+      "responses": [
+        "Yes, a Sub-Post Office is located near the Commercial Complex. Courier services pick up mail daily at 4 PM."
+      ]
+    },
+    {
+      "tag": "printing_xerox",
+      "patterns": [
+        "Where can I print my assignment?",
+        "Is there a xerox shop nearby?",
+        "Where is the photocopy center?",
+        "How much does printing cost?"
+      ],
+      "responses": [
+        "Reprography centers are available in the Library and the Student Activity Center. Printing cost is 5 cents per page."
+      ]
+    },
+    {
+      "tag": "alumni_network",
+      "patterns": [
+        "How can I join the alumni association?",
+        "When is the alumni meet held?",
+        "How do I connect with seniors?",
+        "Is there a network for old students?"
+      ],
+      "responses": [
+        "Register on alumni.university.edu. The Annual Alumni Meet is held on the last Sunday of December."
+      ]
+    },
+    {
+      "tag": "convocation",
+      "patterns": [
+        "When is the convocation ceremony held?",
+        "How do I register for graduation?",
+        "When will I receive my degree?",
+        "Is attendance mandatory for convocation?"
+      ],
+      "responses": [
+        "Convocation is usually held in November. Eligible students must register online and pay the convocation fee."
+      ]
+    },
+    {
+      "tag": "incubation_startup",
+      "patterns": [
+        "I have a startup idea, can the college help?",
+        "Is there an incubation center on campus?",
+        "Does the college provide funding for startups?",
+        "Where is the entrepreneurship cell?"
+      ],
+      "responses": [
+        "Our 'Innovation Hub' supports student startups with office space, mentoring, and seed funding. Visit the R&D Block."
+      ]
+    },
+    {
+      "tag": "counseling_psych",
+      "patterns": [
+        "I am feeling stressed, where can I get help?",
+        "Is there a student counselor available?",
+        "Do you provide mental health support?",
+        "Who can I talk to if I am depressed?"
+      ],
+      "responses": [
+        "A professional student counselor is available in Block B. Sessions are free and strictly confidential."
+      ]
+    },
+    {
+      "tag": "lost_found",
+      "patterns": [
+        "I lost my bag, where should I check?",
+        "Where is the lost and found department?",
+        "I found a wallet, where should I submit it?",
+        "What happens to lost items?"
+      ],
+      "responses": [
+        "Please report lost or found items to the Security Office at the Main Gate. Unclaimed items are disposed of after 30 days."
+      ]
+    },
+    {
+      "tag": "branch_change",
+      "patterns": [
+        "Is it possible to change my branch?",
+        "What are the rules for branch sliding?",
+        "Can I switch from Mechanical to CSE?",
+        "When can I apply for a branch change?"
+      ],
+      "responses": [
+        "Branch change is allowed after the 1st year if you have a CGPA > 8.5 and no backlogs, subject to seat availability."
+      ]
+    },
+    {
+      "tag": "electives_choice",
+      "patterns": [
+        "How do I choose my electives?",
+        "What are open electives?",
+        "When does elective registration start?",
+        "Can I select any subject as an elective?"
+      ],
+      "responses": [
+        "Elective registration opens on the ERP portal 2 weeks before the semester starts. Choosing early is recommended."
+      ]
+    },
+    {
+      "tag": "railway_concession",
+      "patterns": [
+        "How do I get a railway concession form?",
+        "Is there a train pass for students?",
+        "Can I get a discount on train tickets?",
+        "Where do I submit the railway form?"
+      ],
+      "responses": [
+        "Collect the Railway Concession form from the Admin Office. Submit it with your ID card copy to get the Registrar's seal."
+      ]
+    },
+    {
+      "tag": "bus_pass_renewal",
+      "patterns": [
+        "How do I renew my bus pass?",
+        "My transport pass expired, what should I do?",
+        "Where can I pay the bus fee?",
+        "How long is the bus pass valid?"
+      ],
+      "responses": [
+        "Bus passes must be renewed every semester. Pay the fee online and get the renewal stamp from the Transport Office."
+      ]
+    },
+    {
+      "tag": "duplicate_marksheet",
+      "patterns": [
+        "I lost my marksheet, how do I get a new one?",
+        "What is the procedure for a duplicate grade card?",
+        "How much does a duplicate marksheet cost?",
+        "Who do I contact for a lost certificate?"
+      ],
+      "responses": [
+        "File an FIR for the lost marksheet, pay the fine of $15, and submit the application to the Controller of Examinations."
+      ]
+    },
+    {
+      "tag": "name_correction",
+      "patterns": [
+        "There is a spelling mistake in my name, how to fix it?",
+        "How do I correct my name in the certificate?",
+        "What is the process for name change?",
+        "My name is wrong on my ID card, what should I do?"
+      ],
+      "responses": [
+        "Submit a request to the Registrar along with your original 10th-grade certificate as proof of the correct name."
+      ]
+    },
+    {
+      "tag": "lor_request",
+      "patterns": [
+        "How do I request a Letter of Recommendation?",
+        "I need an LOR for my masters application, who do I ask?",
+        "Can a faculty member give me a reference letter?",
+        "What documents do I need for an LOR?"
+      ],
+      "responses": [
+        "Approach your project guide or subject teacher. You usually need to provide your resume and SOP for them to draft the LOR."
+      ]
+    },
+    {
+      "tag": "medium_instruction",
+      "patterns": [
+        "How do I get a Medium of Instruction certificate?",
+        "Is the college English medium?",
+        "I need proof that my degree was in English, what do I do?",
+        "Where can I get the MOI letter?"
+      ],
+      "responses": [
+        "You can request a 'Medium of Instruction' certificate from the Admin Office proving that your course was conducted in English."
+      ]
+    },
+    {
+      "tag": "laptop_specs",
+      "patterns": [
+        "What are the laptop requirements for students?",
+        "Which laptop should I buy for CSE?",
+        "Is it compulsory to have a laptop?",
+        "What specifications do you recommend for a laptop?"
+      ],
+      "responses": [
+        "A laptop is highly recommended. Suggested specs: i5 Processor, 8GB RAM, 512GB SSD. Windows/Linux preferred for Engineering."
+      ]
+    },
+    {
+      "tag": "software_license",
+      "patterns": [
+        "Do we get any free software licenses?",
+        "Is Microsoft Office free for students?",
+        "How do I get the MATLAB license key?",
+        "Do we have access to AutoCAD?"
+      ],
+      "responses": [
+        "The university provides free Office 365, MATLAB, and AutoCAD licenses. Check your student email for login details."
+      ]
+    },
+    {
+      "tag": "student_email",
+      "patterns": [
+        "What is my official college email ID?",
+        "How do I login to my student mail?",
+        "Is the email hosted on Google Workspace?",
+        "What is the default password for the email?"
+      ],
+      "responses": [
+        "Your official email is rollnumber@student.university.edu. Use it for all official communication and Google Classroom."
+      ]
+    },
+    {
+      "tag": "vpn_access",
+      "patterns": [
+        "How do I use the VPN for the library?",
+        "Can I access journals from home?",
+        "What are the proxy settings for remote access?",
+        "Where can I download the VPN client?"
+      ],
+      "responses": [
+        "Download the University VPN client from the IT support page to access digital library resources from home."
+      ]
+    },
+    {
+      "tag": "remedial_classes",
+      "patterns": [
+        "When are the remedial classes held?",
+        "Is there a makeup class for missed lectures?",
+        "Are there extra classes for weak students?",
+        "I missed some classes, what should I do?"
+      ],
+      "responses": [
+        "Remedial classes are conducted on Saturdays for students with low internal marks or attendance."
+      ]
+    },
+    {
+      "tag": "guest_house",
+      "patterns": [
+        "How do I book the guest house?",
+        "Can my parents stay on campus?",
+        "What is the cost of the guest house?",
+        "Is there a room for visitors?"
+      ],
+      "responses": [
+        "Parents can stay in the University Guest House ($20/night). Booking must be done 3 days in advance via the Admin Office."
+      ]
+    },
+    {
+      "tag": "prayer_hall",
+      "patterns": [
+        "Is there a prayer room on campus?",
+        "Where is the nearest mosque or temple?",
+        "Is there a meditation hall?",
+        "Where can I pray?"
+      ],
+      "responses": [
+        "We have a common Meditation Hall near the library. Designated prayer rooms are also available in hostels."
+      ]
+    },
+    {
+      "tag": "stationery_store",
+      "patterns": [
+        "Where is the stationery shop?",
+        "Can I buy notebooks on campus?",
+        "Where can I get a lab record book?",
+        "Is there a bookstore nearby?"
+      ],
+      "responses": [
+        "The Student Co-op Store near the canteen sells notebooks, lab records, and engineering drawing instruments."
+      ]
+    },
+    {
+      "tag": "hair_salon",
+      "patterns": [
+        "Is there a barber shop on campus?",
+        "Where is the beauty parlor?",
+        "Can I get a haircut inside the campus?",
+        "Where is the salon located?"
+      ],
+      "responses": [
+        "Yes, there is a gents' salon and a ladies' beauty parlor in the shopping complex near the residential quarters."
+      ]
+    },
+    {
+      "tag": "student_council",
+      "patterns": [
+        "How do I join the student council?",
+        "When are the elections held?",
+        "Can I become a class representative?",
+        "What positions are available in the student union?"
+      ],
+      "responses": [
+        "Student Council elections are held in September. You can run for President, Secretary, or Class Representative."
+      ]
+    },
+    {
+      "tag": "gate_coaching",
+      "patterns": [
+        "Does the college provide GATE coaching?",
+        "Are there classes for entrance exam prep?",
+        "Is there CAT coaching available?",
+        "Where can I register for career classes?"
+      ],
+      "responses": [
+        "The university offers weekend coaching for GATE and CAT for pre-final year students. Register at the Career Center."
+      ]
+    },
+    {
+      "tag": "research_funding",
+      "patterns": [
+        "How do I get funding for my research?",
+        "Does the college reimburse conference fees?",
+        "Can I publish a paper with university support?",
+        "Is there a grant for student projects?"
+      ],
+      "responses": [
+        "The university reimburses registration fees for students presenting papers at IEEE/Scopus conferences."
+      ]
+    },
+    {
+      "tag": "plagiarism_check",
+      "patterns": [
+        "Where can I check plagiarism for my report?",
+        "Do students have access to Turnitin?",
+        "What is the allowed similarity index?",
+        "How do I scan my project report?"
+      ],
+      "responses": [
+        "You can get your project report checked for plagiarism at the Central Library. The allowed limit is 15%."
+      ]
+    },
+    {
+      "tag": "auditorium",
+      "patterns": [
+        "What is the capacity of the main auditorium?",
+        "Is there a seminar hall for events?",
+        "Where is the main event venue?",
+        "How many people can sit in the auditorium?"
+      ],
+      "responses": [
+        "Our main auditorium seats 1,200 people. We also have 4 seminar halls for smaller workshops and guest lectures."
+      ]
+    },
+    {
+      "tag": "disability_support",
+      "patterns": [
+        "Is the campus wheelchair accessible?",
+        "Are there ramps and lifts for disabled students?",
+        "Can I request a scribe for the exam?",
+        "What support is available for disabled students?"
+      ],
+      "responses": [
+        "The campus is wheelchair accessible. Students with disabilities can request a scribe for exams via the Exam Cell."
+      ]
+    },
+    {
+      "tag": "harassment_complaint",
+      "patterns": [
+        "How do I report harassment?",
+        "Is there a women's safety cell?",
+        "Who is in the ICC committee?",
+        "Where can I file a complaint against a teacher?"
+      ],
+      "responses": [
+        "The Internal Complaints Committee (ICC) handles harassment cases strictly. Contact icc@university.edu for confidential help."
+      ]
+    },
+    {
+      "tag": "minor_degree",
+      "patterns": [
+        "Can I get a minor degree in another subject?",
+        "Is there an honors program available?",
+        "How many extra credits do I need for a minor?",
+        "Can a CSE student do a minor in finance?"
+      ],
+      "responses": [
+        "Students with CGPA > 8.0 can opt for a 'Minor Degree' in another discipline by earning 20 extra credits."
+      ]
+    },
+    {
+      "tag": "gap_year",
+      "patterns": [
+        "What is the policy on taking a gap year?",
+        "Can I take a break for a semester?",
+        "Is medical leave allowed for a full year?",
+        "What is the maximum duration to complete the course?"
+      ],
+      "responses": [
+        "A gap year is permitted only on genuine medical grounds approved by the Medical Board. Max course duration is 8 years."
+      ]
+    },
+    {
+      "tag": "bank_loan_letter",
+      "patterns": [
+        "How do I get a loan estimation letter?",
+        "I need a fee demand letter for the bank, where to get it?",
+        "Can I download the bank letter online?",
+        "What document is needed for an education loan?"
+      ],
+      "responses": [
+        "You can generate the Fee Estimation Letter required for bank loans directly from the Fee Payment tab in the portal."
+      ]
+    },
+    {
+      "tag": "industrial_visit",
+      "patterns": [
+        "Does the college organize industrial visits?",
+        "Are factory tours mandatory?",
+        "When is the next IV trip?",
+        "Which companies do we visit?"
+      ],
+      "responses": [
+        "One Industrial Visit (IV) per year is mandatory. Departments organize trips to companies like BHEL and Infosys."
+      ]
+    },
+    {
+      "tag": "smart_class",
+      "patterns": [
+        "Are the classrooms smart classrooms?",
+        "Do the classrooms have projectors?",
+        "Are the lecture halls air-conditioned?",
+        "What facilities are available in the class?"
+      ],
+      "responses": [
+        "All classrooms have LCD projectors and Wi-Fi. MBA lecture halls are air-conditioned."
+      ]
+    },
+    {
+      "tag": "lockers",
+      "patterns": [
+        "Is there a locker facility for students?",
+        "Where can I keep my bag safely?",
+        "How do I rent a locker?",
+        "Are lockers available for day scholars?"
+      ],
+      "responses": [
+        "Lockers are available for rent in the Student Center ($10/semester). Contact the Estate Office."
+      ]
+    },
+    {
+      "tag": "drinking_water",
+      "patterns": [
+        "Is drinking water available on every floor?",
+        "Is the water safe to drink?",
+        "Where are the water coolers located?",
+        "Do you use RO water purifiers?"
+      ],
+      "responses": [
+        "RO purified water coolers are installed on every floor of academic and hostel blocks."
+      ]
+    },
+    {
+      "tag": "sanitary_dispenser",
+      "patterns": [
+        "Is there a sanitary napkin dispenser?",
+        "Where can I find a pad vending machine?",
+        "Are there incinerators in the washrooms?",
+        "What hygiene facilities are available for girls?"
+      ],
+      "responses": [
+        "Sanitary napkin dispensers and incinerators are installed in all ladies' washrooms and the Girls' Hostel."
+      ]
+    },
+    {
+      "tag": "newsletter",
+      "patterns": [
+        "Does the college have a magazine?",
+        "Is there a student newsletter?",
+        "Can I write for the campus newspaper?",
+        "Where can I read campus news?"
+      ],
+      "responses": [
+        "The official monthly newsletter is 'The Voice'. Students can submit articles to the editorial board."
+      ]
+    },
+    {
+      "tag": "part_time_job",
+      "patterns": [
+        "Can I work part-time on campus?",
+        "Is there a work-study program?",
+        "How can I become a library assistant?",
+        "Can students earn while they learn?"
+      ],
+      "responses": [
+        "We have an 'Earn While You Learn' scheme. Students can work as Library or Lab Assistants for 10 hours/week."
+      ]
+    },
+    {
+      "tag": "distance_learning",
+      "patterns": [
+        "Does the university offer distance education?",
+        "Can I get an online degree?",
+        "Are there any correspondence courses?",
+        "Is part-time B.Tech available?"
+      ],
+      "responses": [
+        "Currently, we only offer full-time on-campus programs. We do not offer distance education degrees."
+      ]
+    },
+    {
+      "tag": "courier_delivery",
+      "patterns": [
+        "Can I receive couriers at the hostel?",
+        "Will Amazon deliver to the campus?",
+        "Where do I pick up my package?",
+        "What address should I use for delivery?"
+      ],
+      "responses": [
+        "Hostel students can receive parcels. Address: Name, Room No, Hostel Block. Collect from the Hostel Guard Room."
+      ]
+    },
+    {
+      "tag": "exam_calculator",
+      "patterns": [
+        "Are calculators allowed in exams?",
+        "Can I use a scientific calculator?",
+        "What are the rules for calculators?",
+        "Is a programmable calculator allowed?"
+      ],
+      "responses": [
+        "Non-programmable scientific calculators are allowed for Engineering exams. Mobile phones are strictly prohibited."
+      ]
+    },
+    {
+      "tag": "provisional_cert",
+      "patterns": [
+        "How do I get my provisional certificate?",
+        "When is the PDC issued?",
+        "Can I use the provisional certificate for a job?",
+        "Where do I request the degree proof?"
+      ],
+      "responses": [
+        "The Provisional Degree Certificate is issued 1 month after final results. It is valid for employment until Convocation."
+      ]
+    },
+    {
+      "tag": "character_cert",
+      "patterns": [
+        "How do I get a character certificate?",
+        "Where do I apply for a conduct certificate?",
+        "Is the behavior certificate mandatory?",
+        "Who signs the conduct certificate?"
+      ],
+      "responses": [
+        "Apply at the Student Affairs Office. You need a clearance signature from your HOD."
+      ]
+    },
+    {
+      "tag": "cgpa_percentage",
+      "patterns": [
+        "How do I convert my CGPA to percentage?",
+        "What is the formula for percentage?",
+        "What is the multiplier for CGPA?",
+        "Can I get a conversion certificate?"
+      ],
+      "responses": [
+        "Multiply CGPA by 9.5 to get percentage. An official conversion certificate is available at the Exam Cell."
+      ]
+    },
+    {
+      "tag": "summer_term",
+      "patterns": [
+        "What is the summer term?",
+        "Is there a fast-track semester?",
+        "When are the summer exams held?",
+        "Can I clear my backlog in summer?"
+      ],
+      "responses": [
+        "Summer Term is an accelerated 1-month program in June/July for final-year students to clear backlogs."
+      ]
+    },
+    {
+      "tag": "drop_course",
+      "patterns": [
+        "Can I drop a subject?",
+        "How do I withdraw from a course?",
+        "What is the deadline to drop a course?",
+        "Can I remove an elective?"
+      ],
+      "responses": [
+        "You can withdraw from an elective within 2 weeks of the semester start without it appearing on your transcript."
+      ]
+    },
+    {
+      "tag": "audit_course",
+      "patterns": [
+        "Can I audit a course?",
+        "Is it possible to sit in class without credit?",
+        "What are the rules for auditing?",
+        "Can I learn a subject without taking exams?"
+      ],
+      "responses": [
+        "You can 'Audit' a course to learn without credits. 75% attendance is required, but no exams."
+      ]
+    },
+    {
+      "tag": "medical_leave",
+      "patterns": [
+        "How do I apply for medical leave?",
+        "Where do I submit my sick leave application?",
+        "Do I need to submit a medical certificate?",
+        "I was in the hospital, what should I do?"
+      ],
+      "responses": [
+        "Submit the Medical Certificate to your Class Advisor within 3 days of returning to campus."
+      ]
+    },
+    {
+      "tag": "on_duty",
+      "patterns": [
+        "How do I apply for OD leave?",
+        "Can I get on-duty permission?",
+        "Is there leave for sports participation?",
+        "How do I submit an event participation certificate?"
+      ],
+      "responses": [
+        "OD leave is granted for representing the university in sports or fests. Attach the event invitation with your request."
+      ]
+    },
+    {
+      "tag": "scribe",
+      "patterns": [
+        "How do I request a scribe?",
+        "Can I get a writer for the exam?",
+        "I have a fracture, can someone write for me?",
+        "What are the rules for using a scribe?"
+      ],
+      "responses": [
+        "If temporarily disabled, apply for a Scribe 1 week before exams. The scribe must be a junior from a different stream."
+      ]
+    },
+    {
+      "tag": "view_answer_script",
+      "patterns": [
+        "Can I see my answer sheet?",
+        "How do I view my exam paper?",
+        "Can I check my marks?",
+        "How do I get a copy of my answer script?"
+      ],
+      "responses": [
+        "You can request to view your evaluated answer script by paying $5 per subject within 3 days of results."
+      ]
+    },
+    {
+      "tag": "consolidated_marksheet",
+      "patterns": [
+        "How do I get a consolidated marksheet?",
+        "What is CMM?",
+        "When do I get the transcript with all semester marks?",
+        "Is the final transcript issued automatically?"
+      ],
+      "responses": [
+        "The Consolidated Marksheet (CMM) containing grades of all 8 semesters is issued after course completion."
+      ]
+    },
+    {
+      "tag": "rank_certificate",
+      "patterns": [
+        "How do I get a rank certificate?",
+        "Can I get proof of my class rank?",
+        "Is there a topper certificate?",
+        "Do I get a certificate for department rank?"
+      ],
+      "responses": [
+        "Rank Certificates are issued to the top 3 students of each department for higher studies applications."
+      ]
+    },
+    {
+      "tag": "gap_affidavit",
+      "patterns": [
+        "Do I need a gap certificate?",
+        "What is a gap affidavit?",
+        "I took a drop year, what proof do I need?",
+        "Is the gap certificate mandatory?"
+      ],
+      "responses": [
+        "If you had a gap before admission, submit a notarized 'Gap Affidavit' on a $2 stamp paper."
+      ]
+    },
+    {
+      "tag": "smoking_ban",
+      "patterns": [
+        "What are the smoking rules?",
+        "Is smoking allowed on campus?",
+        "Can I smoke cigarettes here?",
+        "What is the tobacco policy?"
+      ],
+      "responses": [
+        "Smoking is STRICTLY PROHIBITED on campus. Violators face a $50 fine and suspension."
+      ]
+    },
+    {
+      "tag": "alcohol_ban",
+      "patterns": [
+        "What is the alcohol policy?",
+        "Is drinking allowed in the hostel?",
+        "Can I keep beer in my room?",
+        "What happens if I am caught drinking?"
+      ],
+      "responses": [
+        "Alcohol consumption is a major offense leading to immediate expulsion from the hostel."
+      ]
+    },
+    {
+      "tag": "lost_key",
+      "patterns": [
+        "I lost my hostel key, what should I do?",
+        "How do I get a duplicate key?",
+        "Can I replace the lock myself?",
+        "What is the charge for a lost key?"
+      ],
+      "responses": [
+        "Report lost keys to the Warden. You will be charged $10 for lock replacement."
+      ]
+    },
+    {
+      "tag": "room_change",
+      "patterns": [
+        "Can I change my hostel room?",
+        "Is a room swap allowed?",
+        "I have a roommate problem, can I shift?",
+        "When can I apply for a room change?"
+      ],
+      "responses": [
+        "Room changes are permitted only at the end of the semester unless authorized by the Warden."
+      ]
+    },
+    {
+      "tag": "guest_stay",
+      "patterns": [
+        "Can a guest stay in the hostel?",
+        "Is my friend allowed to stay overnight?",
+        "Can day scholars stay in the hostel?",
+        "What is the visitor stay policy?"
+      ],
+      "responses": [
+        "Guests are not allowed in student rooms. Day scholars can rent guest rooms during exams for $5/day."
+      ]
+    },
+    {
+      "tag": "courier_time",
+      "patterns": [
+        "What is the courier timing?",
+        "When does the parcel arrive?",
+        "What is the delivery time for packages?",
+        "Where do I pick up my mail?"
+      ],
+      "responses": [
+        "Courier vans arrive at the Hostel Gate between 4 PM and 6 PM. Be present to collect your package."
+      ]
+    },
+    {
+      "tag": "food_app",
+      "patterns": [
+        "Can I order from Zomato?",
+        "Is Swiggy allowed inside?",
+        "How do I order food online?",
+        "What are the food delivery rules?"
+      ],
+      "responses": [
+        "Food delivery apps are allowed. You must collect your order from the Main Gate."
+      ]
+    },
+    {
+      "tag": "birthday_party",
+      "patterns": [
+        "What are the birthday rules?",
+        "Can we cut a cake in the hostel?",
+        "Are parties allowed in the hostel?",
+        "What are the celebration rules?"
+      ],
+      "responses": [
+        "Cake cutting is allowed in common rooms. No loud music or noise after 10 PM."
+      ]
+    },
+    {
+      "tag": "pets",
+      "patterns": [
+        "Are pets allowed in the hostel?",
+        "Can I bring my dog to campus?",
+        "Is it okay to keep a cat in my room?",
+        "What is the pet policy?"
+      ],
+      "responses": [
+        "Pets are not allowed. Service animals for disabled students are permitted with approval."
+      ]
+    },
+    {
+      "tag": "cycling",
+      "patterns": [
+        "Is cycling allowed on campus?",
+        "Can I rent a bicycle?",
+        "Is there a bike share program?",
+        "Where can I park my cycle?"
+      ],
+      "responses": [
+        "We are a green campus. You can use the free 'Campus Bike Share' or bring your own bicycle."
+      ]
+    },
+    {
+      "tag": "helmet",
+      "patterns": [
+        "Is a helmet mandatory?",
+        "Does the pillion rider need a helmet?",
+        "What are the motorcycle rules?",
+        "Can I enter without a helmet?"
+      ],
+      "responses": [
+        "Helmets are MANDATORY for both rider and pillion. Entry is denied without helmets."
+      ]
+    },
+    {
+      "tag": "night_canteen",
+      "patterns": [
+        "Is there a night canteen?",
+        "Where can I get late night food?",
+        "What are the night canteen timings?",
+        "Can I get a midnight snack?"
+      ],
+      "responses": [
+        "The Night Canteen near Hostel Block B is open from 9 PM to 2 AM."
+      ]
+    },
+    {
+      "tag": "vending_machine",
+      "patterns": [
+        "Is there a vending machine?",
+        "Where can I buy snacks?",
+        "Is there a coffee machine nearby?",
+        "Where can I get chips?"
+      ],
+      "responses": [
+        "Vending machines are located in the lobby of every academic block and the library."
+      ]
+    },
+    {
+      "tag": "water_cooler",
+      "patterns": [
+        "When are the water coolers cleaned?",
+        "The water is dirty, what should I do?",
+        "How do I report a water issue?",
+        "When is the filter changed?"
+      ],
+      "responses": [
+        "Water coolers are cleaned every Saturday. Report issues by scanning the QR code on the machine."
+      ]
+    },
+    {
+      "tag": "3d_print",
+      "patterns": [
+        "Is there a 3D printer available?",
+        "Where is the maker space?",
+        "Can I print a prototype?",
+        "What is the cost of 3D printing?"
+      ],
+      "responses": [
+        "The 'Maker Space' has 5 3D printers. Filament cost is $0.10 per gram."
+      ]
+    },
+    {
+      "tag": "language_lab",
+      "patterns": [
+        "Is there a language lab?",
+        "Can I learn French here?",
+        "Where can I improve my English skills?",
+        "Is there a soft skills lab?"
+      ],
+      "responses": [
+        "The Language Lab offers IELTS prep and basic French/German lessons."
+      ]
+    },
+    {
+      "tag": "server_room",
+      "patterns": [
+        "Can I visit the server room?",
+        "Where is the data center?",
+        "How do I access HPC?",
+        "Is the IT room open to students?"
+      ],
+      "responses": [
+        "Access to the Data Center is restricted to authorized research scholars and IT staff."
+      ]
+    },
+    {
+      "tag": "av_room",
+      "patterns": [
+        "How do I book an AV room?",
+        "Is there a projector room available?",
+        "How can I reserve a seminar room?",
+        "Where is the presentation hall?"
+      ],
+      "responses": [
+        "Book AV Rooms via the Department Clerk. A faculty signature is required."
+      ]
+    },
+    {
+      "tag": "torrent_block",
+      "patterns": [
+        "Are torrents blocked on Wi-Fi?",
+        "Can I download via P2P?",
+        "Why can't I download movies?",
+        "Is there an internet restriction?"
+      ],
+      "responses": [
+        "P2P and torrent sites are blocked on campus Wi-Fi to preserve bandwidth."
+      ]
+    },
+    {
+      "tag": "biometric_fail",
+      "patterns": [
+        "What if the biometric doesn't work?",
+        "My fingerprint is not working, what to do?",
+        "Is manual attendance allowed?",
+        "There is a scanner error, help?"
+      ],
+      "responses": [
+        "If the biometric fails, sign the manual attendance register kept with the instructor."
+      ]
+    },
+    {
+      "tag": "charging_points",
+      "patterns": [
+        "Where can I charge my laptop?",
+        "Are there power sockets in class?",
+        "Where can I charge my phone?",
+        "Are plug points available?"
+      ],
+      "responses": [
+        "Charging points are available at every desk in the library and lecture halls."
+      ]
+    },
+    {
+      "tag": "solar_energy",
+      "patterns": [
+        "Does the campus use solar power?",
+        "Is this a green campus?",
+        "Do you have renewable energy?",
+        "Where are the solar panels?"
+      ],
+      "responses": [
+        "40% of our power comes from rooftop solar panels on Academic Blocks."
+      ]
+    },
+    {
+      "tag": "tax_cert",
+      "patterns": [
+        "How do I get a tax certificate?",
+        "Can I use the fee receipt for tax?",
+        "Where is the 80C certificate?",
+        "I need income tax proof, what to do?"
+      ],
+      "responses": [
+        "Download the Tuition Fee Certificate for tax exemption from the Fee Portal."
+      ]
+    },
+    {
+      "tag": "old_receipt",
+      "patterns": [
+        "I lost my fee receipt, how to get it?",
+        "Where is my old payment proof?",
+        "Can I download an old receipt?",
+        "How do I get a duplicate receipt?"
+      ],
+      "responses": [
+        "Past fee receipts are archived in your Student Portal under 'Payment History'."
+      ]
+    },
+    {
+      "tag": "cheque_fee",
+      "patterns": [
+        "Can I pay fees by cheque?",
+        "Is cheque payment accepted?",
+        "What is the penalty for a bounced cheque?",
+        "What is the fee payment mode?"
+      ],
+      "responses": [
+        "Cheques are accepted only for Hostel Fees. Tuition must be online/DD. Bounce fine: $50."
+      ]
+    },
+    {
+      "tag": "dd_info",
+      "patterns": [
+        "What are the DD details?",
+        "In whose favor should the demand draft be?",
+        "Where is the DD payable?",
+        "What name should be on the DD?"
+      ],
+      "responses": [
+        "Draw DD in favor of 'The Registrar, [University Name]', payable at [City]."
+      ]
+    },
+    {
+      "tag": "cash_counter",
+      "patterns": [
+        "Can I pay in cash?",
+        "What are the bank counter timings?",
+        "Can I pay fees in cash?",
+        "What are the bank hours?"
+      ],
+      "responses": [
+        "The Bank Cash Counter is open 10:00 AM - 3:30 PM (Lunch: 1:30-2:00)."
+      ]
+    },
+    {
+      "tag": "caution_refund",
+      "patterns": [
+        "How do I get my caution deposit refund?",
+        "When is the security deposit refunded?",
+        "How do I get my deposit back?",
+        "Is the library deposit refundable?"
+      ],
+      "responses": [
+        "Caution Deposit is refunded 3 months after graduation upon 'No Dues' submission."
+      ]
+    },
+    {
+      "tag": "no_dues_process",
+      "patterns": [
+        "How do I get a no dues certificate?",
+        "What is the clearance process?",
+        "Is the no dues process online?",
+        "How do I get final clearance?"
+      ],
+      "responses": [
+        "Initiate 'No Dues' on the portal. It auto-routes to Library/Hostel for approval."
+      ]
+    },
+    {
+      "tag": "staff_housing",
+      "patterns": [
+        "Where are the staff quarters?",
+        "Is there faculty housing?",
+        "Where is the teachers colony?",
+        "Can students enter the residential zone?"
+      ],
+      "responses": [
+        "The Faculty Residential Zone is in South Campus. Student entry is restricted."
+      ]
+    },
+    {
+      "tag": "teaching_assistant",
+      "patterns": [
+        "How can I apply for TA?",
+        "What is a teaching assistant?",
+        "What is the TA stipend?",
+        "Is there a PG job available?"
+      ],
+      "responses": [
+        "M.Tech/Ph.D. students can apply for TAships. Stipend: $200/month."
+      ]
+    },
+    {
+      "tag": "patent_filing",
+      "patterns": [
+        "How do I file a patent?",
+        "Where is the IPR cell?",
+        "Does the college support patents?",
+        "Is there help for innovation?"
+      ],
+      "responses": [
+        "The IPR Cell covers 100% filing costs for student patents."
+      ]
+    },
+    {
+      "tag": "fire_safety",
+      "patterns": [
+        "When is the fire drill?",
+        "What does the emergency alarm mean?",
+        "What is the evacuation plan?",
+        "Is there fire safety training?"
+      ],
+      "responses": [
+        "Mandatory Fire Drills are held semesterly. Evacuate via stairs when the alarm rings."
+      ]
+    },
+    {
+      "tag": "snake_control",
+      "patterns": [
+        "What if I see a snake on campus?",
+        "Is there animal control?",
+        "Who is the snake catcher?",
+        "What to do about wildlife?"
+      ],
+      "responses": [
+        "Do not provoke wildlife. Call Security (Ext 555) for the professional snake catcher."
+      ]
+    },
+    {
+      "tag": "pest_control",
+      "patterns": [
+        "Is there a mosquito problem?",
+        "What is the fogging schedule?",
+        "Is there pest control?",
+        "How do I report a dengue risk?"
+      ],
+      "responses": [
+        "Fogging is done daily at 6 PM. Register room complaints in the Hostel Maintenance book."
+      ]
+    },
+    {
+      "tag": "pool_rules",
+      "patterns": [
+        "What are the swimming rules?",
+        "Is there a dress code for the pool?",
+        "What is the pool timing?",
+        "Do I need a swimming membership?"
+      ],
+      "responses": [
+        "Nylon swimwear is mandatory. Showers are compulsory. Timings: 6-8 AM, 4-7 PM."
+      ]
+    },
+    {
+      "tag": "blood_donation",
+      "patterns": [
+        "Where can I donate blood?",
+        "Is there a blood camp?",
+        "When is the NSS blood drive?",
+        "Is there a blood bank?"
+      ],
+      "responses": [
+        "NSS organizes blood camps every semester. Donors get certificates and attendance credit."
+      ]
+    },
+    {
+      "tag": "nss_cert",
+      "patterns": [
+        "How do I get an NSS certificate?",
+        "Is there a social service certificate?",
+        "What are the benefits of NSS?",
+        "How can I get the certificate?"
+      ],
+      "responses": [
+        "NSS Certificates are issued after 2 years (120 hours) of service."
+      ]
+    },
+    {
+      "tag": "sports_equipment",
+      "patterns": [
+        "Can I borrow sports kit?",
+        "Is there a cricket bat available?",
+        "How do I issue a football?",
+        "Where is the sports store?"
+      ],
+      "responses": [
+        "Borrow kits from the Sports Store by depositing your ID card. Return by 6 PM."
+      ]
+    },
+    {
+      "tag": "weekend_access",
+      "patterns": [
+        "Is the campus open on Sunday?",
+        "Can I enter on the weekend?",
+        "Is the library open on Saturday?",
+        "Do I have holiday access?"
+      ],
+      "responses": [
+        "Campus is open on weekends. Labs require special faculty permission."
+      ]
+    },
+    {
+      "tag": "wall_jumping",
+      "patterns": [
+        "What is the penalty for leaving without a pass?",
+        "What happens if I jump the wall?",
+        "Can I sneak out?",
+        "What if I am caught outside?"
+      ],
+      "responses": [
+        "Leaving without a pass is a severe offense involving parents and a $100 fine."
+      ]
+    },
+    {
+      "tag": "degree_correction",
+      "patterns": [
+        "There is a spelling mistake in my degree, what to do?",
+        "How do I correct my degree?",
+        "My name is wrong in the degree, help?",
+        "How do I reissue my degree?"
+      ],
+      "responses": [
+        "Surrender the original degree and apply to the Controller of Exams with proof."
+      ]
+    },
+    {
+      "tag": "migration_validity",
+      "patterns": [
+        "When does the migration certificate expire?",
+        "How long is it valid for?",
+        "I lost my migration certificate, what to do?",
+        "Is the TC valid?"
+      ],
+      "responses": [
+        "Migration Certificates don't expire. Duplicates require a police FIR."
+      ]
+    },
+    {
+      "tag": "confidential_result",
+      "patterns": [
+        "What is a confidential result?",
+        "I need an urgent result for a job, help?",
+        "Can you send a transcript to my employer?",
+        "Is there a secret result?"
+      ],
+      "responses": [
+        "We can send Confidential Results directly to employers before official declaration."
+      ]
+    },
+    {
+      "tag": "lanyard",
+      "patterns": [
+        "Do I have to wear my ID card?",
+        "What is the lanyard color code?",
+        "Is the tag compulsory?",
+        "What is the ID rule?"
+      ],
+      "responses": [
+        "Wearing ID cards with the correct lanyard (Yellow=UG, Blue=PG) is mandatory."
+      ]
+    },
+    {
+      "tag": "guest_visit",
+      "patterns": [
+        "Can my parents visit me?",
+        "Is a family meeting allowed?",
+        "What is the visitor time?",
+        "Where can I meet my parents?"
+      ],
+      "responses": [
+        "Parents can visit 9 AM - 6 PM in the lobby or guest house. No room entry."
+      ]
+    },
+    {
+      "tag": "music_loud",
+      "patterns": [
+        "Is loud music allowed?",
+        "Can I use speakers in the hostel?",
+        "How do I file a noise complaint?",
+        "What are the quiet hours?"
+      ],
+      "responses": [
+        "Large speakers are banned. Use headphones. Quiet hours: 10 PM - 6 AM."
+      ]
+    },
+    {
+      "tag": "skating",
+      "patterns": [
+        "Is skateboarding allowed?",
+        "Can I use roller blades?",
+        "What are the skating rules?",
+        "Is there a skate park?"
+      ],
+      "responses": [
+        "Skating is allowed on paved paths, but prohibited inside corridors."
+      ]
+    },
+    {
+      "tag": "bus_breakdown",
+      "patterns": [
+        "What if the bus fails?",
+        "The bus didn't come, what to do?",
+        "Who do I call for a transport issue?",
+        "I missed the bus, help?"
+      ],
+      "responses": [
+        "Call Transport Manager (Ext 404). Backup vehicles are arranged immediately."
+      ]
+    },
+    {
+      "tag": "iot_lab",
+      "patterns": [
+        "Where is the IoT lab?",
+        "Can I get an Arduino kit?",
+        "Is Raspberry Pi available?",
+        "Where is the sensor lab?"
+      ],
+      "responses": [
+        "The IoT Lab provides Arduinos/Pis for projects. Return components after use."
+      ]
+    },
+    {
+      "tag": "psych_lab",
+      "patterns": [
+        "Is there a Psychology lab?",
+        "Can I take a behavior test?",
+        "Where is the counseling lab?",
+        "Is there a personality test?"
+      ],
+      "responses": [
+        "The Arts Block Psychology Lab is open for research and testing."
+      ]
+    },
+    {
+      "tag": "mobile_app",
+      "patterns": [
+        "Is there a Moodle app?",
+        "What is the college app?",
+        "Can I access LMS on mobile?",
+        "How do I access course material on phone?"
+      ],
+      "responses": [
+        "Download 'Moodle' app. Server URL: lms.university.edu."
+      ]
+    },
+    {
+      "tag": "generator",
+      "patterns": [
+        "Is there power backup?",
+        "What happens if there is an electricity cut?",
+        "Is there a generator?",
+        "Do you have a DG set?"
+      ],
+      "responses": [
+        "100% DG backup restores power within 30 seconds of an outage."
+      ]
+    },
+    {
+      "tag": "scholarship_renew",
+      "patterns": [
+        "How do I renew my scholarship?",
+        "Is scholarship continuation automatic?",
+        "Do I need to apply every year?",
+        "Where is the renewal form?"
+      ],
+      "responses": [
+        "Scholarships must be renewed annually by submitting the renewal form and mark sheet."
+      ]
+    },
+    {
+      "tag": "external_scholarship",
+      "patterns": [
+        "How do I apply for ONGC scholarship?",
+        "Is there a private grant available?",
+        "Can I get external aid?",
+        "How do I get a foundation scholarship?"
+      ],
+      "responses": [
+        "Get the required Bonafide Certificate for external scholarships from the Registrar."
+      ]
+    },
+    {
+      "tag": "loan_extension",
+      "patterns": [
+        "How do I extend my loan?",
+        "I need a loan for next year, what to do?",
+        "Where do I get the demand letter?",
+        "What bank paper is needed?"
+      ],
+      "responses": [
+        "Request a 'Demand Letter' on the portal for next year's loan disbursement."
+      ]
+    },
+    {
+      "tag": "refund_status",
+      "patterns": [
+        "Why is my refund delayed?",
+        "Where is my refund?",
+        "How do I check refund status?",
+        "I have not received money, help?"
+      ],
+      "responses": [
+        "Refunds take 15-30 days. Visit Accounts Officer if delayed further."
+      ]
+    },
+    {
+      "tag": "job_noc",
+      "patterns": [
+        "How do I get an NOC for a job?",
+        "Can I work while studying?",
+        "I need an internship NOC, how to get it?",
+        "Is part time work allowed?"
+      ],
+      "responses": [
+        "Full-time jobs aren't allowed. NOCs are issued for internships/part-time work."
+      ]
+    },
+    {
+      "tag": "phd_salary",
+      "patterns": [
+        "What is the PhD stipend?",
+        "Is there a research salary?",
+        "What is the JRF amount?",
+        "When is the fellowship date?"
+      ],
+      "responses": [
+        "Full-time scholars get $400/month, credited by the 10th."
+      ]
+    },
+    {
+      "tag": "startup_deferred",
+      "patterns": [
+        "What is deferred placement?",
+        "What if my startup fails?",
+        "Can I get placement after business?",
+        "What is the entrepreneur rule?"
+      ],
+      "responses": [
+        "Entrepreneurs can defer placement for 2 years. If the startup fails, they can rejoin placements."
+      ]
+    },
+    {
+      "tag": "earthquake",
+      "patterns": [
+        "Is there earthquake safety?",
+        "What is the seismic zone?",
+        "Is there a disaster plan?",
+        "Is the building safe?"
+      ],
+      "responses": [
+        "Buildings are Zone IV compliant. Drop, cover, and hold on during tremors."
+      ]
+    },
+    {
+      "tag": "gym_instructor",
+      "patterns": [
+        "Is there a gym trainer?",
+        "Do you have a workout coach?",
+        "Can I get a personal trainer?",
+        "What is the instructor time?"
+      ],
+      "responses": [
+        "Certified trainers are available 6-9 AM and 5-8 PM."
+      ]
+    },
+    {
+      "tag": "yoga",
+      "patterns": [
+        "Is there a yoga class?",
+        "Do you have meditation?",
+        "Is there morning yoga?",
+        "Who is the yoga teacher?"
+      ],
+      "responses": [
+        "Free Yoga classes: 6:30 AM daily in the Community Center."
+      ]
+    },
+    {
+      "tag": "sunday_gate",
+      "patterns": [
+        "What is the Sunday timing?",
+        "Is there a weekend curfew?",
+        "When does the gate close on Sunday?",
+        "Can I go out on Sunday?"
+      ],
+      "responses": [
+        "Sunday hostel closing is extended to 10:00 PM."
+      ]
+    },
+    {
+      "tag": "hall_ticket_error",
+      "patterns": [
+        "My hall ticket is wrong, what to do?",
+        "There is a name error in admit card, help?",
+        "My subject is missing, what to do?",
+        "The photo is wrong, help?"
+      ],
+      "responses": [
+        "Report errors to Exam Cell 24hrs before exam for a temporary pass."
+      ]
+    },
+    {
+      "tag": "retotaling",
+      "patterns": [
+        "What is retotaling?",
+        "Can you count marks again?",
+        "Is there a calculation error?",
+        "Check total marks please?"
+      ],
+      "responses": [
+        "Retotaling checks calculation only. Revaluation re-checks answers."
+      ]
+    },
+    {
+      "tag": "degree_pickup",
+      "patterns": [
+        "Where do I collect my degree?",
+        "Can I pick up the certificate?",
+        "Can you send degree by post?",
+        "Can my parent collect degree?"
+      ],
+      "responses": [
+        "Collect in person. Parents need an authorization letter to collect it."
+      ]
+    },
+    {
+      "tag": "course_completion",
+      "patterns": [
+        "What is the course completion cert?",
+        "What is CCC?",
+        "I finished my program, what next?",
+        "I need proof of completion, help?"
+      ],
+      "responses": [
+        "Issued immediately after final exams, before results are declared."
+      ]
+    },
+    {
+      "tag": "bus_pass_lost",
+      "patterns": [
+        "I lost my bus pass, what to do?",
+        "Can I get a duplicate pass?",
+        "My transport card is lost, help?",
+        "What is the pass fine?"
+      ],
+      "responses": [
+        "Pay $5 fine at accounts and get a duplicate from Transport Manager."
+      ]
+    },
+    {
+      "tag": "mess_rebate",
+      "patterns": [
+        "What is mess rebate?",
+        "Can I get a food bill deduction?",
+        "I was absent for mess, what to do?",
+        "Can I reduce my fee?"
+      ],
+      "responses": [
+        "Rebate is given for >5 days absence with prior leave approval."
+      ]
+    },
+    {
+      "tag": "night_library",
+      "patterns": [
+        "Is there night study?",
+        "Is the library overnight?",
+        "Is the reading room open at night?",
+        "Can I study late?"
+      ],
+      "responses": [
+        "Reading Room is open 24/7 during exams; closes at Midnight otherwise."
+      ]
+    },
+    {
+      "tag": "project_submit",
+      "patterns": [
+        "What is the project deadline?",
+        "When is the thesis submission?",
+        "What is the report format?",
+        "Where do I submit the final project?"
+      ],
+      "responses": [
+        "Submit 3 hard copies and 1 soft copy in IEEE format."
+      ]
+    },
+    {
+      "tag": "convocation_reg",
+      "patterns": [
+        "How do I register for convocation?",
+        "What is the graduation fee?",
+        "How do I apply for degree ceremony?",
+        "Is gown rental included?"
+      ],
+      "responses": [
+        "Register in October. Fee is $30 (includes gown rental)."
+      ]
+    },
+    {
+      "tag": "vacation_stay",
+      "patterns": [
+        "Can I stay in the hostel in summer?",
+        "Can I stay during vacation?",
+        "Is there a cloak room?",
+        "Where is luggage storage?"
+      ],
+      "responses": [
+        "Vacate rooms in summer. Store luggage in the common Cloak Room."
+      ]
+    }
+  ]
+}
